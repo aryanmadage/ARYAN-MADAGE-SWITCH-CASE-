@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main() {
+    int water_level;
+    printf("Enter water level (between 0-100): ");
+    scanf("%d", &water_level);
+    printf("You have entered %d water level\n", water_level);
+    if (water_level < 50) {
+        printf("Turn ON motor\n");
+    } else {
+        printf("Turn OFF motor\n");
+    }
+    return 0;
+}
